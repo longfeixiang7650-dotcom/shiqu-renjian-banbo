@@ -11,7 +11,7 @@ from collections import Counter, defaultdict
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_JSONL = os.path.join(BASE, 'data', 'sentences.jsonl')
-OUT_HTML = os.path.join(BASE, 'web', 'index.html')
+OUT_HTML = os.path.join(BASE, 'docs', 'index.html')
 
 CATEGORIES_ORDER = [
     ('爱情', '一、爱情 · 情话'),
@@ -186,7 +186,7 @@ def main():
     html = gen_html(items)
     with open(OUT_HTML, 'w', encoding='utf-8') as f:
         f.write(html)
-    print('\n已生成 web/index.html')
+    print('\n已生成 docs/index.html')
 
 if __name__ == '__main__':
     main()
